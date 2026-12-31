@@ -1,14 +1,15 @@
-# OCR-APT
+# OCR-APT: Reconstructing APT Stories from Audit Logs
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17254415.svg)](https://doi.org/10.5281/zenodo.17254415)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17107271.svg)](https://doi.org/10.5281/zenodo.17107271)
 
+OCR-APT detects advanced persistent threats (APTs) in system audit logs and reconstructs the attack story. It uses graph neural networks (GNNs) to find anomalous subgraphs. It then uses LLMs to write a readable report of the attack, and it validates each stage of the report.
 
-**OCR-APT** is an APT detection system designed to identify anomalous nodes and subgraphs, prioritize alerts based on abnormality levels, and reconstruct attack stories to support comprehensive investigations.  
+**Paper:** [OCR-APT: Reconstructing APT Stories from Audit Logs using Subgraph Anomaly Detection and LLMs](https://doi.org/10.1145/3719027.3765219), ACM CCS 2025. [arXiv](https://arxiv.org/abs/2510.15188)
 
-The system leverages **GNN-based subgraph anomaly detection** to uncover suspicious activities and **LLM-based reporting** to generate human-like attack narratives.  
+**Main result:** An average F1 score of 0.96, compared with 0.945 for FLASH and 0.248 for NODLINK. The evaluation uses the DARPA TC3, OpTC and NODLINK datasets.
 
-This repository contains the code for the paper **OCR-APT: Reconstructing APT Stories through Subgraph Anomaly Detection and LLMs**, accepted at ACM CCS 2025.
+[Architecture](#system-architecture) | [Setup](#setup-ocr-apt) | [Citation](#citation)
 
 ---
 ## Repository Roadmap
