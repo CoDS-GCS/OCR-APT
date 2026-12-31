@@ -124,3 +124,7 @@ series = {CCS '25}
 }
 
 ```
+
+## License
+
+Copyright 2026 Concordia Data Systems (CoDS) Lab, Concordia University, and the authors. Licensed under the [Apache License 2.0](LICENSE).
